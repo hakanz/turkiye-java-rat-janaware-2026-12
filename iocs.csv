@@ -1,0 +1,12 @@
+type,value,description
+sha256,39429c1ad3a47d006d363e5b7b71cb2150f1484b196f825736b6b990b731fabc,Layer 1 (delivered JAR)
+md5,67f233e0eb414655cfd6e0553c44a321,Layer 1 (delivered JAR)
+sha256,05372cf8d2a7301b03de9040ab7afacab3a554a2bc0ea433fcd1a4fde1c277fd,Layer 2
+md5,449e50787966746c80effcd27a3415c3,Layer 2
+sha256,75fffb385e583c11e85fd86e1e5b2bdeb08a432c5b20f69f84aae765b786fafd,Layer 3 (RAT)
+md5,e80f3273d84865c41f3ceea747b70ab1,Layer 3 (RAT)
+domain,logistics[.]monster,C2
+ip-port,143.246.192[.]130:46567,C2 commands (DNS on 2026-12-30)
+ip-port,143.246.192[.]130:46568,C2 remote desktop and files (DNS on 2026-12-30)
+email,vevo[@]vevo[.]fashion,Phishing sender; may be spoofed or compromised
+url,hxxps://drive.google[.]com/uc?export=download&id=1GPosN8l0EuPtZi1snXwYiDydAx9knBjx,Delivery link
